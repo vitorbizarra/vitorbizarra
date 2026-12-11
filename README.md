@@ -49,16 +49,9 @@ Atualmente, também trabalho com a integração de **Inteligência Artificial** 
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img
-    height="170"
-    src="https://github-readme-stats-sigma-five.vercel.app/api?username=vitorbizarra&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true"
-    alt="GitHub Stats"
-  />
-  <img
-    height="170"
-    src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=vitorbizarra&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
-    alt="Linguagens mais utilizadas"
-  />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=vitorbizarra&theme=tokyonight" alt="Estatísticas do GitHub" width="49%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=vitorbizarra&theme=tokyonight" alt="Linguagens mais utilizadas em commits" width="49%" />
+  <img src="https://streak-stats.demolab.com?user=vitorbizarra&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições" width="98.6%" />
 </div>
 
 ## 🤝 Contato
