@@ -2,20 +2,22 @@
 
 ### Desenvolvedor Full Stack | PHP • Laravel • TALL Stack
 
+📍 Sorocaba, SP
+
 Sou desenvolvedor de software com foco em **PHP e Laravel**, atuando no desenvolvimento e manutenção de aplicações web, APIs, integrações com serviços externos e sistemas legados.
 
-Atualmente, também trabalho com a integração de **Inteligência Artificial** em aplicações Laravel, utilizando tecnologias como **RAG, bancos vetoriais e Docker** para construção de assistentes especializados e recuperação semântica de informações.
+Atualmente, também trabalho com a integração de **Inteligência Artificial** em aplicações Laravel, utilizando tecnologias como **RAG, bancos vetoriais, MCP e Docker** para construção de assistentes especializados e recuperação semântica de informações.
 
 ## 👨‍💻 Sobre mim
 
 - 🎓 Tecnólogo em **Análise e Desenvolvimento de Sistemas** pela Facens.
 - 🐘 Foco profissional em **PHP e Laravel**.
-- ⚡ Experiência com **TALL Stack** — Tailwind CSS, Alpine.js, Laravel e Livewire.
+- ⚡ Experiência com **TALL Stack**: Tailwind CSS, Alpine.js, Laravel e Livewire.
 - 🔌 Desenvolvimento de **APIs REST e integrações com serviços externos**.
-- 🤖 Integração de aplicações com **modelos de Inteligência Artificial, RAG e bancos vetoriais**.
-- 🐳 Utilização de **Docker** para desenvolvimento e infraestrutura de aplicações.
+- 🤖 Integração de aplicações com **modelos de IA, RAG, bancos vetoriais e servidores MCP**.
+- 🐳 Uso de **Docker** para desenvolvimento e infraestrutura de aplicações.
 - 🗄️ Experiência com bancos de dados relacionais, especialmente **MySQL**.
-- 🚀 Interesse constante em arquitetura, qualidade de código, performance e boas práticas de desenvolvimento.
+- 🚀 Interesse constante em arquitetura, qualidade de código, performance e boas práticas.
 
 ## 🛠️ Principais tecnologias
 
@@ -33,6 +35,7 @@ Atualmente, também trabalho com a integração de **Inteligência Artificial** 
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white)
 ![Alpine.js](https://img.shields.io/badge/Alpine.js-8BC0D0?logo=alpinedotjs&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?logo=vuedotjs&logoColor=white)
 ![Angular](https://img.shields.io/badge/Angular-DD0031?logo=angular&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
