@@ -19,6 +19,16 @@ Atualmente, também trabalho com a integração de **Inteligência Artificial** 
 - 🗄️ Experiência com bancos de dados relacionais, especialmente **MySQL**.
 - 🚀 Interesse constante em arquitetura, qualidade de código, performance e boas práticas.
 
+## 🚀 Projetos em destaque
+
+| Projeto | Descrição | Stack |
+| --- | --- | --- |
+| [🍐 perai-anota](https://github.com/vitorbizarra/perai-anota) | App de notas e páginas local-first para desktop, no espírito do Notion: páginas aninhadas, workspaces, busca e servidor MCP para assistentes de IA. Sem servidor, sem conta, sem telemetria. | TypeScript |
+| [🌿 tem-pe-aqui](https://github.com/vitorbizarra/tem-pe-aqui) | Site aberto e gratuito onde qualquer pessoa registra onde uma planta está crescendo (arruda, boldo, pitanga, ora-pro-nóbis, PANC…) para que outros encontrem a mais próxima. | TypeScript |
+| [🧊 rubiks-solver](https://github.com/vitorbizarra/rubiks-solver) | Resolvedor 3D interativo de cubo mágico com validação e reprodução passo a passo. | Next.js • React Three Fiber |
+| [🎧 tiny-deck](https://github.com/vitorbizarra/tiny-deck) | Widget para a barra de tarefas do Windows que mostra a bateria dos dispositivos Bluetooth e a música em reprodução, com controles de mídia. | C# • WPF |
+| [📊 laravel-gtag](https://github.com/vitorbizarra/laravel-gtag) | Pacote para configurar facilmente o Google gtag em aplicações Laravel. | PHP • Laravel |
+
 ## 🛠️ Principais tecnologias
 
 ### Backend
