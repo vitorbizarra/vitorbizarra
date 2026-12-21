@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 456 50" width="456" height="50" role="img">
+<title>07 Contato</title>
+<style>@media (prefers-reduced-motion: no-preference) {.bar{animation:bar 1s cubic-bezier(0.2,0.8,0.2,1) .2s both;transform-box:fill-box;transform-origin:0 50%}}
+@keyframes bar{from{transform:scaleX(0)}}</style><text x="0" y="32" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" font-weight="700" fill="#0496ff" xml:space="preserve">07</text><text x="36" y="34" font-family="'Space Mono','JetBrains Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="30" font-weight="700" fill="#001b33" letter-spacing="-1.2" xml:space="preserve">Contato</text><rect class="bar" x="36" y="42" width="117.6" height="4" rx="2" fill="#0496ff"/>
+</svg>
