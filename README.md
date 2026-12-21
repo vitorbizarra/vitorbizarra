@@ -1,73 +1,53 @@
-# Olá, eu sou Vitor Bizarra! 👋
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="profile/banner-dark.svg"><img src="profile/banner-light.svg" width="828" alt="Vitor Bizarra, Fullstack Engineer. Construo produtos de ponta a ponta, do banco de dados à interface, de sistemas legados a integrações com IA. Aberto a novas oportunidades. Sorocaba, SP."></picture></p>
 
-### Desenvolvedor Full Stack | PHP • Laravel • TALL Stack
+<p>
+<a href="https://vitorbizarra.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/link-site-dark.svg"><img src="profile/link-site-light.svg" width="273" alt="Portfólio: vitorbizarra.github.io"></picture></a>
+<a href="https://www.linkedin.com/in/vitor-bizarra/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/link-linkedin-dark.svg"><img src="profile/link-linkedin-light.svg" width="273" alt="LinkedIn"></picture></a>
+<a href="mailto:vitorbizarracontato@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/link-email-dark.svg"><img src="profile/link-email-light.svg" width="273" alt="E-mail: vitorbizarracontato@gmail.com"></picture></a>
+</p>
 
-📍 Sorocaba, SP
+## <picture><source media="(prefers-color-scheme: dark)" srcset="profile/section-about-dark.svg"><img src="profile/section-about-light.svg" width="456" alt="01 Sobre"></picture>
 
-Sou desenvolvedor de software com foco em **PHP e Laravel**, atuando no desenvolvimento e manutenção de aplicações web, APIs, integrações com serviços externos e sistemas legados.
+Fullstack Engineer em Sorocaba, SP, que escolhe a ferramenta pelo problema, não o contrário. Já entreguei em **PHP, TypeScript, Python, Rust e C#**: de APIs e filas a apps desktop e mapas interativos. Levo a sério qualidade (análise estática, testes, TDD, code review, CI/CD) e trabalho com busca, Redis e **IA com LLMs, RAG e MCP**.
 
-Atualmente, também trabalho com a integração de **Inteligência Artificial** em aplicações Laravel, utilizando tecnologias como **RAG, bancos vetoriais, MCP e Docker** para construção de assistentes especializados e recuperação semântica de informações.
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/about-status-dark.svg"><img src="profile/about-status-light.svg" width="412" alt="Status: aberto a novas oportunidades, vagas e projetos como Fullstack Engineer"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/about-experience-dark.svg"><img src="profile/about-experience-light.svg" width="412" alt="Experiência: 4+ anos desenvolvendo software"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/about-degree-dark.svg"><img src="profile/about-degree-light.svg" width="412" alt="Formação: Tecnólogo em ADS, FACENS, 2022 a 2024"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/about-languages-dark.svg"><img src="profile/about-languages-light.svg" width="412" alt="Idiomas: português nativo, inglês C1"></picture>
+</p>
 
-## 👨‍💻 Sobre mim
+## <picture><source media="(prefers-color-scheme: dark)" srcset="profile/section-impact-dark.svg"><img src="profile/section-impact-light.svg" width="456" alt="02 Impacto"></picture>
 
-- 🎓 Tecnólogo em **Análise e Desenvolvimento de Sistemas** pela Facens.
-- 🐘 Foco profissional em **PHP e Laravel**.
-- ⚡ Experiência com **TALL Stack**: Tailwind CSS, Alpine.js, Laravel e Livewire.
-- 🔌 Desenvolvimento de **APIs REST e integrações com serviços externos**.
-- 🤖 Integração de aplicações com **modelos de IA, RAG, bancos vetoriais e servidores MCP**.
-- 🐳 Uso de **Docker** para desenvolvimento e infraestrutura de aplicações.
-- 🗄️ Experiência com bancos de dados relacionais, especialmente **MySQL**.
-- 🚀 Interesse constante em arquitetura, qualidade de código, performance e boas práticas.
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/impact-legacy-dark.svg"><img src="profile/impact-legacy-light.svg" width="273" alt="50+ sites legados migrados para PHP 8.3, com chamados de erro perto de zero"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/impact-search-dark.svg"><img src="profile/impact-search-light.svg" width="273" alt="Busca de 9s para 250ms com Typesense e Scout em cerca de 19 mil registros"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/impact-deploy-dark.svg"><img src="profile/impact-deploy-light.svg" width="273" alt="Deploy de 4h para 3min, trocando FTP manual por Git Hooks"></picture>
 
-## 🚀 Projetos em destaque
+## <picture><source media="(prefers-color-scheme: dark)" srcset="profile/section-projects-dark.svg"><img src="profile/section-projects-light.svg" width="456" alt="03 Projetos"></picture>
 
-| Projeto | Descrição | Stack |
-| --- | --- | --- |
-| [🍐 perai-anota](https://github.com/vitorbizarra/perai-anota) | App de notas e páginas local-first para desktop, no espírito do Notion: páginas aninhadas, workspaces, busca e servidor MCP para assistentes de IA. Sem servidor, sem conta, sem telemetria. | TypeScript |
-| [🌿 tem-pe-aqui](https://github.com/vitorbizarra/tem-pe-aqui) | Site aberto e gratuito onde qualquer pessoa registra onde uma planta está crescendo (arruda, boldo, pitanga, ora-pro-nóbis, PANC…) para que outros encontrem a mais próxima. | TypeScript |
-| [🧊 rubiks-solver](https://github.com/vitorbizarra/rubiks-solver) | Resolvedor 3D interativo de cubo mágico com validação e reprodução passo a passo. | Next.js • React Three Fiber |
-| [🎧 tiny-deck](https://github.com/vitorbizarra/tiny-deck) | Widget para a barra de tarefas do Windows que mostra a bateria dos dispositivos Bluetooth e a música em reprodução, com controles de mídia. | C# • WPF |
-| [📊 laravel-gtag](https://github.com/vitorbizarra/laravel-gtag) | Pacote para configurar facilmente o Google gtag em aplicações Laravel. | PHP • Laravel |
+<a href="https://github.com/vitorbizarra/perai-anota"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/project-perai-anota-dark.svg"><img src="profile/project-perai-anota-light.svg" width="412" alt="Peraí, Anota! App de notas local-first no espírito do Notion, com páginas aninhadas, workspaces, busca e servidor MCP. Rust, Tauri, React, TypeScript, SQLite."></picture></a>
+<a href="https://github.com/vitorbizarra/tem-pe-aqui"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/project-tem-pe-aqui-dark.svg"><img src="profile/project-tem-pe-aqui-light.svg" width="412" alt="Tem Pé Aqui. Mapa colaborativo para registrar onde uma planta está crescendo e achar a mais próxima. Next.js, Supabase, PostGIS, Leaflet."></picture></a>
+<a href="https://github.com/vitorbizarra/tiny-deck"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/project-tiny-deck-dark.svg"><img src="profile/project-tiny-deck-light.svg" width="412" alt="TinyDeck. Widget na barra de tarefas do Windows com a bateria dos dispositivos Bluetooth e a música tocando. C#, WPF, .NET 10."></picture></a>
+<a href="https://github.com/vitorbizarra/laravel-gtag"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/project-laravel-gtag-dark.svg"><img src="profile/project-laravel-gtag-light.svg" width="412" alt="Laravel Gtag. Google Analytics via gtag.js em apps Laravel. 439+ instalações no Packagist. PHP, Laravel."></picture></a>
+<a href="https://github.com/vitorbizarra/rubiks-solver"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/project-rubiks-solver-dark.svg"><img src="profile/project-rubiks-solver-light.svg" width="412" alt="Rubik's Solver. Resolve o cubo mágico em 3D, com validação e reprodução passo a passo. Next.js, React Three Fiber."></picture></a>
+<a href="https://github.com/vitorbizarra?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/project-more-dark.svg"><img src="profile/project-more-light.svg" width="412" alt="Todos os repositórios no GitHub"></picture></a>
 
-## 🛠️ Principais tecnologias
+Teste o [Tem Pé Aqui](https://tem-pe-aqui.vercel.app) e o [Rubik's Solver](https://rubiks-solver-kappa.vercel.app) no navegador, ou baixe o [Peraí, Anota!](https://github.com/vitorbizarra/perai-anota/releases) e o [TinyDeck](https://github.com/vitorbizarra/tiny-deck/releases/latest).
 
-### Backend
+## <picture><source media="(prefers-color-scheme: dark)" srcset="profile/section-experience-dark.svg"><img src="profile/section-experience-light.svg" width="456" alt="04 Experiência"></picture>
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?logo=laravel&logoColor=white)
-![Livewire](https://img.shields.io/badge/Livewire-4E56A6?logo=livewire&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?logo=springboot&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/experience-dark.svg"><img src="profile/experience-light.svg" width="828" alt="Desenvolvedor Full Stack na DevSquad (jul 2024 a jul 2026), Desenvolvedor Backend na Agência Make Web (mar 2022 a jun 2024), Tecnólogo em ADS na FACENS e Técnico em ADS na ETEC Fernando Prestes"></picture>
 
-### Frontend
+## <picture><source media="(prefers-color-scheme: dark)" srcset="profile/section-stack-dark.svg"><img src="profile/section-stack-light.svg" width="456" alt="05 Stack"></picture>
 
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white)
-![Alpine.js](https://img.shields.io/badge/Alpine.js-8BC0D0?logo=alpinedotjs&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?logo=vuedotjs&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?logo=angular&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css&logoColor=white)
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/stack-dark.svg"><img src="profile/stack-light.svg" width="828" alt="Backend: PHP, Laravel, Livewire, Filament, Python, Node.js, APIs REST. Frontend: TypeScript, React, Alpine.js, Tailwind CSS. Dados e busca: MySQL, SQLite, Redis, Typesense, Qdrant, embeddings. Qualidade e DevOps: PHPStan, Pest, PHPUnit, Docker, GitHub Actions, AWS S3. IA: LLMs, RAG, MCP, Anthropic, OpenAI e Gemini APIs."></picture>
 
-### Banco de dados & Infraestrutura
+## <picture><source media="(prefers-color-scheme: dark)" srcset="profile/section-activity-dark.svg"><img src="profile/section-activity-light.svg" width="456" alt="06 Atividade"></picture>
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![Apache](https://img.shields.io/badge/Apache-D22128?logo=apache&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/stats-heatmap-dark.svg"><img src="profile/stats-heatmap-light.svg" width="828" alt="Mapa de contribuições no GitHub nos últimos 12 meses"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/stats-totals-dark.svg"><img src="profile/stats-totals-light.svg" width="412" alt="Totais de contribuições, dias ativos, maior sequência e repositórios públicos"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/stats-languages-dark.svg"><img src="profile/stats-languages-light.svg" width="412" alt="Linguagens mais usadas nos repositórios públicos"></picture>
 
-## 📊 GitHub Stats
+## <picture><source media="(prefers-color-scheme: dark)" srcset="profile/section-contact-dark.svg"><img src="profile/section-contact-light.svg" width="456" alt="07 Contato"></picture>
 
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=vitorbizarra&theme=tokyonight" alt="Estatísticas do GitHub" width="49%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=vitorbizarra&theme=tokyonight" alt="Linguagens mais utilizadas em commits" width="49%" />
-  <img src="https://streak-stats.demolab.com?user=vitorbizarra&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições" width="98.6%" />
-</div>
-
-## 🤝 Contato
-
-[![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=white)](https://www.linkedin.com/in/vitor-bizarra/)
-[![Email](https://img.shields.io/badge/Email-EA4335?logo=gmail&logoColor=white)](mailto:vitorbizarracontato@gmail.com)
+<a href="mailto:vitorbizarracontato@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/contact-dark.svg"><img src="profile/contact-light.svg" width="828" alt="Vamos conversar? Aberto a vagas e projetos como Fullstack Engineer. E-mail: vitorbizarracontato@gmail.com"></picture></a>
