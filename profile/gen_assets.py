@@ -2,8 +2,6 @@
 
 Usage: python profile/gen_assets.py
 """
-import random
-
 from theme import (CW, DISPLAY, MONO, SHADOW, TERM, chip, chips, clip, esc, fmt, icon, mono,
                    motion, save, tag, text, text_width, tile, wrap)
 
@@ -19,7 +17,7 @@ PROJECT_H = 304
 TERMINAL = [
     ("whoami", ["Vitor Bizarra · Fullstack Engineer"]),
     ("cat linguagens.txt", ["PHP  TypeScript  Python  Rust  C#"]),
-    ("ls ~/projetos", ["perai-anota  tem-pe-aqui  tiny-deck", "laravel-gtag  rubiks-solver"]),
+    ("ls ~/projetos", ["perai-anota  tem-pe-aqui  norma", "claude-fuel  laravel-gtag"]),
     ("echo $STATUS", ["Aberto a novas oportunidades"]),
 ]
 
@@ -317,34 +315,59 @@ def tem_art(t):
     return "".join(parts), rules, keyframes
 
 
-def tiny_art(t):
-    ink, paper = t["accent_ink"], t["paper"]
-    parts = [
-        f'<rect x="232" y="14" width="152" height="56" rx="6" fill="{paper}" stroke="{ink}" stroke-width="2"/>',
-        f'<rect x="241" y="23" width="38" height="38" rx="4" fill="{ink}"/>',
-        f'<circle cx="260" cy="42" r="9" fill="none" stroke="{t["accent"]}" stroke-width="3"/>',
-        f'<circle cx="260" cy="42" r="2.5" fill="{t["accent"]}"/>',
-        f'<rect x="288" y="26" width="72" height="7" rx="2" fill="{ink}"/>',
-        f'<rect x="288" y="39" width="46" height="5" rx="2" fill="{ink}" opacity=".4"/>',
-        f'<rect x="288" y="53" width="86" height="5" rx="2.5" fill="{ink}" opacity=".2"/>',
-        f'<rect class="prog" x="288" y="53" width="86" height="5" rx="2.5" fill="{t["accent"]}"/>',
-        f'<rect x="200" y="82" width="184" height="32" rx="6" fill="{paper}" stroke="{ink}" stroke-width="2"/>',
-    ]
-    for i, bx in enumerate([210, 248]):
+def norma_art(t):
+    ink, paper, accent = t["accent_ink"], t["paper"], t["accent"]
+    pw, ph, y = 74, 102, 14
+
+    def bar(x, top, width, height=4, opacity=".45", cls=""):
+        return (f'<rect{cls} x="{x}" y="{top}" width="{width}" height="{height}" rx="1.5" '
+                f'fill="{ink}" opacity="{opacity}"/>')
+
+    parts = [f'<rect x="{x}" y="{y}" width="{pw}" height="{ph}" rx="4" fill="{paper}" stroke="{ink}" '
+             f'stroke-width="2"/>' for x in (222, 310)]
+    # Cover: institution, author, title, city and year, all centered.
+    for top, width, height, opacity in [(26, 44, 4, ".45"), (42, 32, 4, ".45"), (59, 50, 6, "1"),
+                                        (69, 36, 6, "1"), (98, 26, 4, ".45"), (105, 14, 4, ".45")]:
+        parts.append(bar(222 + (pw - width) / 2, top, width, height, opacity))
+    # Text page: margins of 3 cm (top, left) and 2 cm (bottom, right), page number in the corner.
+    left, right = 310 + 11, 310 + pw - 7
+    parts.append(f'<rect class="mg" x="{left - 3}" y="{y + 10}" width="{right - left + 6}" height="{ph - 17}" '
+                 f'fill="none" stroke="{accent}" stroke-width="1.5" stroke-dasharray="3 2.5"/>')
+    parts.append(text(right, y + 8, "15", 6.5, ink, weight=700, anchor="end"))
+    parts.append(text(left, 34, "1", 8, ink, weight=700))
+    parts.append(bar(left + 8, 28, 34, 6, "1"))
+    for i in range(8):
+        indent = 9 if i in (0, 4) else 0
+        width = right - left - indent - (18 if i in (3, 7) else 0)
+        parts.append(bar(left + indent, 42 + i * 8, width, cls=f' class="ln" style="animation-delay:{i * 0.4:.2f}s"'))
+    rules = (".ln{animation:ln 8s steps(10,end) infinite;transform-box:fill-box;transform-origin:0 50%}"
+             ".mg{animation:mg 8s linear infinite}")
+    keyframes = ("@keyframes ln{0%{transform:scaleX(0)}6%,60%{transform:scaleX(1)}64%,100%{transform:scaleX(0)}}"
+                 "@keyframes mg{to{stroke-dashoffset:-44}}")
+    return "".join(parts), rules, keyframes
+
+
+def fuel_art(t):
+    ink, paper, accent = t["accent_ink"], t["paper"], t["accent"]
+    parts = [f'<rect x="200" y="18" width="184" height="96" rx="6" fill="{paper}" stroke="{ink}" stroke-width="2"/>']
+    for i, (label, share, reset) in enumerate([("5h", 0.42, "2h12"), ("7d", 0.78, "3d3h")]):
+        x = 212 + i * 88
+        level = 72 * share
         parts += [
-            f'<rect x="{bx}" y="91" width="26" height="14" rx="3" fill="none" stroke="{ink}" stroke-width="2"/>',
-            f'<rect x="{bx + 26}" y="95" width="3" height="6" rx="1" fill="{ink}"/>',
-            f'<rect class="batt" style="animation-delay:{-i * 2.3:.1f}s" x="{bx + 3}" y="94" width="20" height="8" rx="1" fill="{ink}"/>',
+            f'<rect x="{x}" y="30" width="18" height="72" rx="3" fill="{ink}" opacity=".15"/>',
+            f'<rect class="fuel" style="animation-delay:{i * 0.4:.1f}s" x="{x}" y="{fmt(102 - level)}" width="18" '
+            f'height="{fmt(level)}" rx="3" fill="{accent}"/>',
+            f'<rect x="{x}" y="30" width="18" height="72" rx="3" fill="none" stroke="{ink}" stroke-width="2"/>',
         ]
-    for i, height in enumerate([14, 9, 16, 11, 13]):
-        parts.append(f'<rect class="eq" style="animation-duration:{0.5 + i * 0.13:.2f}s" x="{300 + i * 8}" '
-                     f'y="{106 - height}" width="5" height="{height}" rx="1" fill="{ink}"/>')
-    parts.append(f'<path d="M358 91v14l12-7z" fill="{ink}"/>')
-    rules = (".prog{animation:prog 9s linear infinite;transform-box:fill-box;transform-origin:0 50%}"
-             ".batt{animation:batt 6s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:0 50%}"
-             ".eq{animation:eq .6s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:50% 100%}")
-    keyframes = ("@keyframes prog{from{transform:scaleX(0)}}@keyframes batt{from{transform:scaleX(.3)}}"
-                 "@keyframes eq{from{transform:scaleY(.3)}}")
+        parts += [f'<line x1="{x + 11}" y1="{30 + 18 * k}" x2="{x + 18}" y2="{30 + 18 * k}" stroke="{ink}" '
+                  f'stroke-width="2"/>' for k in (1, 2, 3)]
+        parts += [
+            text(x + 27, 46, label, 11, ink, weight=700),
+            text(x + 26, 72, f"{share:.0%}", 20, ink, weight=700, family=DISPLAY, spacing=-1),
+            text(x + 27, 98, reset, 11, ink, weight=500),
+        ]
+    rules = ".fuel{animation:fuel 7s " + EASE + " infinite;transform-box:fill-box;transform-origin:50% 100%}"
+    keyframes = "@keyframes fuel{0%{transform:scaleY(0)}18%,88%{transform:scaleY(1)}96%,100%{transform:scaleY(0)}}"
     return "".join(parts), rules, keyframes
 
 
@@ -364,47 +387,6 @@ def gtag_art(t):
     return "".join(parts), rules, keyframes
 
 
-def rubik_art(t):
-    ink = t["accent_ink"]
-    size = 54
-    ax, ay = 292, 12
-    a = (0.866 * size, 0.5 * size)
-    b = (-0.866 * size, 0.5 * size)
-    d = (0, size)
-
-    def add(*vectors):
-        return (sum(v[0] for v in vectors), sum(v[1] for v in vectors))
-
-    A = (ax, ay)
-    body = [A, add(A, a), add(A, a, d), add(A, a, b, d), add(A, b, d), add(A, b)]
-    parts = [f'<polygon points="{" ".join(f"{fmt(px)},{fmt(py)}" for px, py in body)}" fill="{ink}" '
-             f'stroke="{ink}" stroke-width="4" stroke-linejoin="round"/>']
-    colors = [t["paper"], t["accent"], t["mid"]]
-    faces = [(A, a, b, 0), (add(A, b), a, d, 1), (add(A, a, b), (-b[0], -b[1]), d, 2)]
-    rng = random.Random(7)
-    used = set()
-    margin = 0.09
-    for origin, e1, e2, solved in faces:
-        for i in range(3):
-            for j in range(3):
-                corners = [(i + margin, j + margin), (i + 1 - margin, j + margin),
-                           (i + 1 - margin, j + 1 - margin), (i + margin, j + 1 - margin)]
-                points = " ".join(
-                    f"{fmt(origin[0] + u / 3 * e1[0] + v / 3 * e2[0])},{fmt(origin[1] + u / 3 * e1[1] + v / 3 * e2[1])}"
-                    for u, v in corners)
-                scrambled = rng.randrange(3)
-                attrs = ""
-                if scrambled != solved:
-                    used.add((scrambled, solved))
-                    attrs = f' class="k{scrambled}{solved}" style="animation-delay:{rng.uniform(0, 0.9):.2f}s"'
-                parts.append(f'<polygon points="{points}" fill="{colors[solved]}"{attrs}/>')
-    rules = "".join(f".k{s}{c}{{animation:k{s}{c} 7s ease-in-out infinite}}" for s, c in sorted(used))
-    keyframes = "".join(
-        f"@keyframes k{s}{c}{{0%,30%{{fill:{colors[s]}}}36%,86%{{fill:{colors[c]}}}92%,100%{{fill:{colors[s]}}}}}"
-        for s, c in sorted(used))
-    return "".join(parts), rules, keyframes
-
-
 PROJECTS = [
     ("perai-anota", ("Peraí,", "Anota!"), "monitor", "desktop · open source · 2026",
      "App de notas local-first no espírito do Notion: páginas aninhadas, workspaces, busca e servidor MCP "
@@ -414,16 +396,17 @@ PROJECTS = [
      "Mapa colaborativo para registrar onde uma planta está crescendo (arruda, boldo, pitanga, PANC) "
      "e achar a mais próxima.",
      ["Next.js", "Supabase", "PostGIS", "Leaflet"], tem_art),
-    ("tiny-deck", ("Tiny", "Deck"), "monitor", "windows · open source · 2026",
-     "Widget na barra de tarefas do Windows com a bateria dos dispositivos Bluetooth e a música tocando, "
-     "com capa do álbum e controles de mídia.",
-     ["C#", "WPF", ".NET 10", "Windows 10/11"], tiny_art),
+    ("norma", ("Norma",), "file", "desktop · open source · 2026",
+     "Editor de texto para trabalhos acadêmicos já nas normas da ABNT: capa, sumário, citações e referências "
+     "automáticas, com exportação para PDF e DOCX.",
+     ["Rust", "Tauri", "React", "TypeScript", "Typst"], norma_art),
+    ("claude-fuel", ("Claude", "Fuel"), "monitor", "windows · widget · 2026",
+     "Widget na barra de tarefas do Windows com os limites de uso do Claude (5 horas e semanal) e o tempo "
+     "até cada um renovar.",
+     ["C#", "WPF", ".NET 10", "Windows 10/11"], fuel_art),
     ("laravel-gtag", ("Laravel", "Gtag"), "package", "pacote laravel · 2024",
      "Google Analytics via gtag.js em apps Laravel: páginas, eventos e métricas. 439+ instalações no Packagist.",
      ["PHP", "Laravel", "Packagist"], gtag_art),
-    ("rubiks-solver", ("Rubik's", "Solver"), "cube", "web · 3d · 2026",
-     "Resolve o cubo mágico em 3D, com validação do estado e reprodução da solução passo a passo.",
-     ["Next.js", "React Three Fiber"], rubik_art),
 ]
 
 
@@ -443,10 +426,11 @@ def projects():
                 clip("card", 0, 0, w, h),
                 f'<g clip-path="url(#card)"><rect width="{w}" height="{thumb}" fill="{t["accent"]}"/>{markup}</g>',
                 f'<line x1="1" y1="{thumb}" x2="{w - 1}" y2="{thumb}" stroke="{t["line"]}" stroke-width="2"/>',
-                text(22, 64, name[0], 28, t["accent_ink"], weight=700, family=DISPLAY, spacing=-1.2),
-                text(22, 98, name[1], 28, t["accent_ink"], weight=700, family=DISPLAY, spacing=-1.2),
-                tag(24, thumb + 32, label, t, icon_name),
             ]
+            name_y = 64 if len(name) == 2 else 81
+            parts += [text(22, name_y + i * 34, word, 28, t["accent_ink"], weight=700, family=DISPLAY, spacing=-1.2)
+                      for i, word in enumerate(name)]
+            parts.append(tag(24, thumb + 32, label, t, icon_name))
             parts += [text(24, 190 + i * 19, line, 13, t["muted"]) for i, line in enumerate(lines)]
             parts.append(chip_markup)
             return "".join(parts)

@@ -28,7 +28,6 @@ THEMES = {
         "line": "#001b33",
         "shadow": "#001b33",
         "paper": "#ffffff",
-        "mid": "#7cc6ff",
         "levels": ["#dbefff", "#9fd3ff", "#4fb2ff", "#0496ff", "#00579c"],
     },
     "dark": {
@@ -42,7 +41,6 @@ THEMES = {
         "line": "#d9efff",
         "shadow": "#0496ff",
         "paper": "#d9efff",
-        "mid": "#0a5fa6",
         "levels": ["#062a4a", "#0a4a80", "#0670c4", "#0496ff", "#8fd0ff"],
     },
 }
@@ -188,7 +186,7 @@ ICONS = {
     "cap": (False, '<path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/>'),
     "zap": (False, '<path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/>'),
     "code": (False, '<path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/>'),
-    "cube": (False, '<path d="M21 16V8l-9-5-9 5v8l9 5 9-5z"/><path d="M3.3 7.5 12 12l8.7-4.5M12 22V12"/>'),
+    "file": (False, '<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M8 13h8M8 17h5"/>'),
     "calendar": (False, '<rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/>'),
 }
 
